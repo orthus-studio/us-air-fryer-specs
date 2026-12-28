@@ -1,0 +1,60 @@
+id,brand_id,name,model_number,format,capacity_quarts,watts,width_in,depth_in,height_in,source_url
+turboblaze-6qt,cosori,TurboBlaze 6.0-Quart,CAF-DC601-KUS,single,,,,,,https://cosori.com/collections/air-fryers/products/turboblaze-air-fryer
+dual-blaze-68qt,cosori,Dual Blaze 6.8-Quart Smart,CAF-P583S-KUS,single,,,,,,https://cosori.com/collections/air-fryers/products/dual-blaze-air-fryer
+pro-le-5qt,cosori,Pro LE 5.0-Quart,CAF-L501-KUS,single,,,,,,https://cosori.com/collections/air-fryers/products/pro-le-5-0-quart-air-fryer
+lite-mini-21qt,cosori,Lite 2.1-Quart Mini,CAF-LI211,single,,,,,,https://cosori.com/collections/air-fryers/products/lite-2-1-quart-mini-air-fryer
+twinfry-9qt,cosori,TWINFRY 9-Quart Double,CAF-TF901-KUS,flex,,,,,,https://cosori.com/collections/air-fryers/products/cosori-twinfry-9-quart-double-air-fryer
+dual-basket-9qt,cosori,9.0-Quart Dual Basket,CAF-R901-AUS,dual,,,,,,https://cosori.com/collections/air-fryers/products/cosori-9-0-quart-dual-basket-air-fryer
+iconic-65qt,cosori,Iconic 6.5-Quart Smart,CAF-SE601S-CUS,single,,,,,,https://cosori.com/collections/air-fryers/products/iconic-air-fryer
+oven-13qt,cosori,13-Quart Air Fryer Oven,CAF-R121-SUS,oven,,,,,,https://cosori.com/collections/air-fryers/products/13-quart-air-fryer-oven
+vortex-6qt,instant,Vortex 6QT,140-3001-01,single,,,,,,https://instantpot.com/collections/air-fryers/products/instant-pot-vortex-6qt-air-fryer
+vortex-plus-clearcook-6qt,instant,Vortex Plus 6QT ClearCook,140-3088-01,single,,,,,,https://instantpot.com/collections/air-fryers/products/instant-pot-vortex-plus-6qt-clearcook-air-fryer
+vortex-dual-clearcook-8qt,instant,Vortex Plus Dual 8QT ClearCook,140-3090-01,dual,,,,,,https://instantpot.com/collections/air-fryers/products/instant-pot-vortex-plus-dual-black-8qt-air-fryer-with-clearcook
+vortex-slim-6qt,instant,Vortex Slim 6QT,140-3100-01,single,,,,,,https://instantpot.com/collections/air-fryers/products/instant-pot-vortex-slim-6qt-air-fryer
+vortex-versazone-9qt,instant,Vortex 9QT VersaZone,140-3092-01,flex,,,,,,https://instantpot.com/collections/air-fryers/products/instant-pot-vortex-9qt-air-fryer-with-versazone-technology
+vortex-plus-4qt,instant,Vortex Plus 4QT,140-3079-01,single,,,,,,https://instantpot.com/collections/air-fryers/products/instant-pot-vortex-plus-4qt-air-fryer
+vortex-plus-6qt,instant,Vortex Plus 6QT,140-3006-01,single,,,,,,https://instantpot.com/collections/air-fryers/products/instant-vortex-plus-6qt-air-fryer
+vortex-chef-clearcook-5qt,instant,Vortex Chef Series 5QT ClearCook,140-3151-01,single,,,,,,https://instantpot.com/collections/air-fryers/products/instant-pot-vortex-chef-series-5qt-air-fryer-clearcook
+vortex-clearcook-odorerase-6qt,instant,Vortex Plus 6QT ClearCook and OdorErase,140-3089-01,single,,,,,,https://instantpot.com/collections/air-fryers/products/instant-pot-vortex-plus-6qt-stainless-steel-air-fryer-with-clearcook-and-odorerase
+vortex-mini-4qt,instant,Vortex Mini 4QT,140-3221-01,single,,,,,,https://instantpot.com/collections/air-fryers/products/instant-pot-4qt-vortex-mini-air-fryer-black
+vortex-plus-truffle-53qt,instant,Vortex Plus 5.3QT Truffle,140-3220-01,single,,,,,,https://instantpot.com/collections/air-fryers/products/instant-pot-5-3qt-vortex-plus-air-fryer-truffle
+air-fryer-pro-5qt,ninja,5-QT Air Fryer Pro,AF141,single,,,,,,https://www.sharkninja.com/ninja-air-fryer-pro-4-in-1/AF141.html
+air-fryer-pro-xl-65qt,ninja,6.5-QT Air Fryer Pro XL,AF181,single,,,,,,https://www.sharkninja.com/ninja-air-fryer-pro-xl-6-in-1/AF181.html
+crispi-dualzone-8qt,ninja,Crispi DualZone 8-QT Glass,DD101PK1,dual,,,,,,https://www.sharkninja.com/ninja-crispi-dualzone-glass-countertop-air-fryer-in-rose-quartz/DD101PK1.html
+crispi-pro-6qt,ninja,Crispi Pro 6-QT Glass,AS101SD,single,,,,,,https://www.sharkninja.com/ninja-crispi-pro-6-in-1-glass-countertop-air-fryer/AS101SD.html
+crispi-4qt,ninja,Crispi 4-in-1 Portable Glass,FN101ST,single,,,,,,https://www.sharkninja.com/ninja-crispi-4-in-1-portable-glass-air-fryer-cooking-system-stone/FN101ST.html
+crispi-5-in-1-4qt,ninja,Crispi 5-in-1 Portable Glass,FN103BF,single,,,,,,https://www.sharkninja.com/ninja-crispi-5-in-1-portable-glass-air-fryer-cooking-system/FN103BF.html
+doublestack-10qt,ninja,DoubleStack 10-QT,SL401SD,dual,,,,,,https://www.sharkninja.com/ninja-doublestack-xl-10-qt-6-in-1-2basket-air-fryer-space-saving-design-in-stone-gold/SL401SD.html
+foodi-dualzone-10qt,ninja,Foodi 10-QT DualZone,DZ401SD,dual,,,,,,https://www.sharkninja.com/ninja-foodi-6-in-1-10-qt.-xl-2-basket-air-fryer-with-dualzone-technology-stone-and-soft-gold/DZ401SD.html
+dualzone-10qt,ninja,DualZone 10-QT,DZ901,dual,,,,,,https://www.sharkninja.com/ninja-dualzone-10-qt-6-in-1-dual-air-fryer-in-grey/DZ901.html
+dualzone-8qt,ninja,DualZone 8-QT,DZ801,dual,,,,,,https://www.sharkninja.com/ninja-dualzone-8-qt-dual-air-fryer-in-grey/DZ801.html
+smart-oven-air-fryer,breville,Smart Oven Air Fryer,BOV860,oven,,,,,,https://www.breville.com/en-us/product/BOV860
+smart-oven-air-fryer-pro,breville,Smart Oven Air Fryer Pro,BOV900,oven,,,,,,https://www.breville.com/en-us/product/bov900
+basket-air-fryer-6qt,cuisinart,6-qt Air Fryer,AIR-200NAS,single,,,,,,https://www.cuisinart.com/6-qt-air-fryer/AIR-200NAS.html
+compact-air-fryer-oven,cuisinart,Compact Air Fryer Toaster Oven,TOA-26,oven,,,,,,https://www.cuisinart.com/compact-air-fryer-toaster-oven/TOA-26.html
+digital-air-fryer-7qt,gourmia,7-Quart Digital Air Fryer,GAF798,single,,,,,,https://shop.gourmia.com/products/gourmia-7-quart-digital-air-fryer-with-auto-shut-off
+digital-air-fryer-6qt,gourmia,6-Quart Digital Air Fryer,GAF652,single,,,,,,https://shop.gourmia.com/products/gourmia-6-qt-digital-air-fryer-with-guided-cooking-and-12-one-touch-cooking-functions
+crispinator-8qt,chefman,Crispinator 8 Qt,C38-8W-1M-US1,single,,,,,,https://chefman.com/collections/air-fryers-1/products/crispinator
+turbofry-dual-dc-9qt,chefman,TurboFry 9 Qt Dual Basket with DC Motor,RJ38-45DBDW,dual,,,,,,https://chefman.com/collections/air-fryers-1/products/9-qt-turbofry-dual-basket-air-fryer-with-dc-motor
+turbofry-35qt,chefman,TurboFry 3.5 Qt 4-in-1,RJ38-35T-V2,single,,,,,,https://chefman.com/collections/air-fryers-1/products/turbofry-3-5-qt-4-in-1-air-fryer
+multifunction-oven-10qt,chefman,Multifunctional Digital Air Fryer 10 Qt,RJ38-10-RDO-V2,oven,,,,,,https://chefman.com/collections/air-fryers-1/products/multifunctional-air-fryer
+dual-window-6qt,chefman,TurboFry Touch 6 Qt Dual-Window,RJ38-SQPF-3TDB-2W,dual,,,,,,https://chefman.com/collections/air-fryers-1/products/turbofry-touch-dual-window-air-fryer
+digital-37qt,hamilton-beach,3.7 Quart Digital Air Fryer,35050,single,,,,,,https://hamiltonbeach.com/3point7-quart-3point5-liter-digital-air-fryer-35050
+rotisserie-oven-116qt,hamilton-beach,11.6 Qt Digital Air Fryer Oven with Rotisserie,35073,oven,,,,,,https://hamiltonbeach.com/11-liter-digital-air-fryer-oven-with-rotisserie-35073
+digital-58qt,hamilton-beach,5.8 Quart Digital Air Fryer,35075,single,,,,,,https://hamiltonbeach.com/5-liter-digital-air-fryer-with-nonstick-basket-35075
+sure-crisp-4slice,hamilton-beach,Sure-Crisp Air Fryer Toaster Oven,31403J,oven,,,,,,https://hamiltonbeach.com/sure-crisp-air-fryer-toaster-oven-stainless-steel-31403j
+1000-series-34qt,philips,1000 Series Airfryer 3.4 Qt,NA110/00,single,,,,,,https://www.usa.philips.com/c-p/NA110_00/1000-series-airfryer-1000-series-32l
+3000-series-65qt,philips,3000 Series Airfryer 6.5 Qt,NA330/00,single,,,,,,https://www.usa.philips.com/c-p/NA330_00/3000-series-airfryer-6.2l
+3000-series-dual,philips,3000 Series Dual Basket Airfryer,NA351/00,dual,,,,,,https://www.usa.philips.com/c-p/NA351_00/3000-series-dual-basket-airfryer
+5000-series-steam-dual-96qt,philips,5000 Series Dual-Basket Airfryer with Steam,NA555/00,dual,,,,,,https://www.usa.philips.com/c-p/NA555_00/5000-series
+tasti-crisp-infrared-26qt,dash,Tasti-Crisp Infrared Digital 2.6 Qt,DAFR26001,single,,,,,,https://bydash.com/products/tasti-crisp-infrared-digital-air-fryer
+tasti-crisp-max-pro-8qt,dash,Tasti-Crisp 8QT Max Pro Ceramic,DCAF80001,single,,,,,,https://bydash.com/products/tasti-crisp-8qt-max-pro-air-fryer
+compact-air-fryer-2qt,dash,Compact Air Fryer 2 Qt,DCAF150GBAQ02,single,,,,,,https://bydash.com/products/dash-compact-air-fryer-aqua
+tasti-crisp-ceramic-digital-26qt,dash,Ceramic Nonstick Tasti-Crisp Digital 2.6 Qt,DCAF26CMGBCM02,single,,,,,,https://bydash.com/products/ceramic-nonstick-tasti-crisp-digital-air-fryer-2-6-qt
+pro-slim-4qt,bella,PRO 4qt Slim Air Fryer,,single,,,,,,https://bellakitchenware.com/shop/products/bella-pro-4qt-slim-air-fryer/?variant=44103709360328
+pro-smartcrisp-8qt,bella,PRO SmartCrisp 8qt Air Fryer,,single,,,,,,https://bellakitchenware.com/shop/products/bella-pro-smartcrisp-8qt-air-fryer/?variant=44100792844488
+chefmaker-combi-6qt,dreo,ChefMaker Combi Fryer,DR-KCM001S,single,,,,,,https://www.dreo.com/products/dreo-chefmaker-combi-fryer
+beautiful-digital-3qt,beautiful,3qt Digital Air Fryer with TurboCrisp,19303,single,,,,,,https://beautifulbydrew.com/collections/air-fryers/products/3qt-air-fryer
+beautiful-digital-6qt,beautiful,6qt Digital Air Fryer with Touch-Activated Display,19028,single,,,,,,https://beautifulbydrew.com/products/6-quart-touchscreen-air-fryer
+beautiful-trizone-9qt,beautiful,9QT TriZone Air Fryer,19089,flex,,,,,,https://beautifulbydrew.com/collections/air-fryers/products/copy-of-9qt-trizone%E2%84%A2-air-fryer
+beautiful-infrared-oven-15l,beautiful,Digital Air Fry Toaster Oven with Infrared Technology,19331,oven,,,,,,https://beautifulbydrew.com/collections/air-fryers/products/digital-air-fry-toaster-oven-with-infrared-technology
